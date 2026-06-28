@@ -1,0 +1,24 @@
+# Runtime
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database — user data, not tracked by git
+data/
+
+# Environment
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
